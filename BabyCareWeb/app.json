@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "BabyCare",
+    "slug": "babycareweb",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#E1C59D"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.babycareweb.app"
+    },
+    "android": {
+      "package": "com.babycareweb.app",
+      "permissions": [
+        "NOTIFICATIONS",
+        "VIBRATE"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#E1C59D"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#CF8E4A"
+        }
+      ]
+    ]
+  }
+}
+
+
